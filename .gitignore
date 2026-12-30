@@ -1,0 +1,29 @@
+# 数据与密钥（绝不入库）
+data/
+*.json.bak
+config.json
+
+# 成片与素材
+output/
+*.mp4
+*.wav
+!assets/*.mp4
+
+# 构建产物
+build/*.exe
+build/soundreel
+build/soundreel.exe~
+
+# 加密核心（分发产物不入库）
+internal/core/core.enc
+
+# 系统与临时
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+tmp/
+*.log
+
+# 工作台私有内容
+.workbuddy/
